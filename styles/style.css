@@ -1,0 +1,51 @@
+body{
+    margin-top: 20px;
+}
+h1{
+    text-align: center;
+    
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 50px;
+}
+
+.title {
+    text-align: center;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+#profilePic {
+    width: 180px;
+    border-radius: 50%;
+    cursor: pointer;;
+    transition: 0.5s;   
+}
+
+.about ul li {
+    margin-bottom: 10px;
+    transition: 0.5s;
+}
+
+
+.about ul li:hover {
+    font-weight: bold;
+    color: skyblue;
+}
+
+form input {
+    padding: 6px;
+    margin: 4px;
+    width: 180px;
+}
+
+button {
+    padding: 8px 20px;
+    cursor: pointer;
+}
